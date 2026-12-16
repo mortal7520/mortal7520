@@ -1,26 +1,24 @@
-# Hi, I'm Mortal (`mortal7520`)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg"><img src="assets/masthead-light.svg" alt="Mortal"></picture>
 
-Local-first AI & MCP tooling engineer. I build thin, modular orchestration layers over permissive MIT / Apache-2.0 open-source engines — zero runtime bloat, strict architectural boundaries, and deterministic verification.
+<p align="center"><strong>I’m Mortal, an independent developer.</strong></p>
 
-## Start Here — Flagship Suite (MIT)
+<p align="center"><a href="https://me.techloomai.com/">Website</a> · <a href="https://services.techloomai.com/en/">TechLoom</a> · <a href="https://x.com/Hua_wei_">X</a> · <a href="README.zh-CN.md">中文</a></p>
 
-| Project | What It Solves | Stack & Surface |
-| :--- | :--- | :--- |
-| [**CollabHub**](https://github.com/mortal7520/collab-hub) | Multi-agent coding control plane with isolated `git worktree` runs, semantic merge (`weave`), blind cross-family review (`sem`/`fallow`), and fail-closed human approval gates. | Node.js 22+ (`0` runtime deps) · 6 MCP tools · Web UI |
-| [**WebSearchCrawl**](https://github.com/mortal7520/web-search-crawl) | Local-first MCP web search, anti-bot crawl, and hybrid LanceDB memory stack with RFC 9111 caching (`hishel`), `Crawl4AI`/`Scrapling`, and SSRF defense — zero API lock-in. | Python 3.11+ & Go CLI · 19 MCP tools · Rust `tach` |
-| [**WriteHub**](https://github.com/mortal7520/write-hub) | Deterministic writing, fact-check, and offline publishing Studio — lint AI prose (`Harper`/`Vale`), check retracted DOIs (`OpenAlex`/`Crossref`), and export Typst PDF / DOCX / Slides / WeChat. | Python 3.10+ (`0` runtime deps) · 12 MCP tools · [Live Studio](https://mortal7520.github.io/write-hub/) |
+One of the quiet pleasures of open source is that two people who may never meet can still make something together.
 
-## Engineering Principles
+I use the tools I build, so each one carries a little of the way I think and work. I share them in the hope that someone else will see a possibility I missed and make it their own.
 
-- **Reuse & wire, don't reinvent:** Delegate parsing, merging, linting, crawling, and indexing to audited MIT / Apache-2.0 upstream engines behind declarative manifests.
-- **Zero-break detachment:** Every external capability slot degrades cleanly without false-positive CI failures or lock-in.
-- **Deterministic & fail-closed:** Explicit boundary checks (`tach`, `fallow`, AST layering), SHA-256 audit trails, and human-in-the-loop gates for destructive mutations.
-- **Local-first by default:** Loopback-bound services, offline-capable caches, and zero telemetry or consumer OAuth proxying.
+## Selected projects
 
-## Recent Releases
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/web-search-crawl-dark.svg"><img src="assets/web-search-crawl-light.svg" alt="" width="19"></picture> [**WebSearchCrawl**](https://github.com/mortal7520/web-search-crawl)　*Web research*  
+Follow a lead across the web, trace a claim to its source, and keep the passage that makes the evidence clear.
 
-<!-- recent_releases starts -->
-- [**write-hub `v9.1.0`**](https://github.com/mortal7520/write-hub/releases/tag/v9.1.0) — Per-Scene Studio Isolation & Deterministic Truth Gates *(2026-12-16)*
-- [**collab-hub `v11.0.0`**](https://github.com/mortal7520/collab-hub/releases/tag/v11.0.0) — Modular Control Plane & OS Sandbox *(2026-12-07)*
-- [**web-search-crawl `v4.2.0`**](https://github.com/mortal7520/web-search-crawl/releases/tag/v4.2.0) — 6-Layer Strict DAG & Security Hardening *(2026-12-07)*
-<!-- recent_releases ends -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hub-dark.svg"><img src="assets/write-hub-light.svg" alt="" width="19"></picture> [**WriteHub**](https://github.com/mortal7520/write-hub)　*Writing and revision*  
+Read two drafts side by side, check them against the source material, and develop a finer ear for your own prose.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/collab-hub-dark.svg"><img src="assets/collab-hub-light.svg" alt="" width="19"></picture> [**CollabHub**](https://github.com/mortal7520/collab-hub)　*Software development*  
+Coordinate a team of AI coding agents and have a different model review each change independently.
+
+---
+
+I welcome ideas, questions, and differing views. You can reach me in the repositories or on [X](https://x.com/Hua_wei_).
