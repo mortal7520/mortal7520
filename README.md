@@ -11,13 +11,13 @@ I use the tools I build, so each one carries a little of the way I think and wor
 ## Selected projects
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/web-search-crawl-dark.svg"><img src="assets/web-search-crawl-light.svg" alt="" width="19"></picture> [**WebSearchCrawl**](https://github.com/mortal7520/web-search-crawl)　*Web research*  
-Follow a lead across the web, trace a claim to its source, and keep the passage that makes the evidence clear.
+Follow a lead through web pages and PDFs, then return to the exact passage that changed your mind.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hub-dark.svg"><img src="assets/write-hub-light.svg" alt="" width="19"></picture> [**WriteHub**](https://github.com/mortal7520/write-hub)　*Writing and revision*  
-Read two drafts side by side, check them against the source material, and develop a finer ear for your own prose.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hub-dark.svg"><img src="assets/write-hub-light.svg" alt="" width="19"></picture> [**Oruvoa**](https://github.com/mortal7520/Oruvoa)　*AI authorship*  
+You decide where the book is going. Your AI author can pick up the manuscript with its sources, alternate drafts and readers’ notes.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/collab-hub-dark.svg"><img src="assets/collab-hub-light.svg" alt="" width="19"></picture> [**CollabHub**](https://github.com/mortal7520/collab-hub)　*Software development*  
-Coordinate a team of AI coding agents and have a different model review each change independently.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/collab-hub-dark.svg"><img src="assets/collab-hub-light.svg" alt="" width="19"></picture> [**CollabHub**](https://github.com/mortal7520/collab-hub)　*AI collaboration*  
+Give a team of AI agents a shared goal. They can challenge a premise, divide the work and pick up where the last session ended.
 
 ---
 

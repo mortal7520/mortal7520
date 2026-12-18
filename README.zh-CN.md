@@ -10,14 +10,14 @@
 
 ## 开源作品
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/web-search-crawl-dark.svg"><img src="assets/web-search-crawl-light.svg" alt="" width="19"></picture> [**WebSearchCrawl**](https://github.com/mortal7520/web-search-crawl)　*网络研究*  
-循着线索跨站检索，追溯一项说法的出处，将关键段落与原文一并保存。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/web-search-crawl-dark.svg"><img src="assets/web-search-crawl-light.svg" alt="" width="19"></picture> [**WebSearchCrawl**](https://github.com/mortal7520/web-search-crawl/blob/main/README.zh-CN.md)　*网络研究*  
+循着线索读遍网页和 PDF。日后想起当初为何改变判断，仍能翻回那一段原文。
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hub-dark.svg"><img src="assets/write-hub-light.svg" alt="" width="19"></picture> [**WriteHub**](https://github.com/mortal7520/write-hub)　*写作与修订*  
-对读不同稿本，核对原始资料，在一字一句的取舍中，逐渐辨明自己的文风。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/write-hub-dark.svg"><img src="assets/write-hub-light.svg" alt="" width="19"></picture> [**Oruvoa**](https://github.com/mortal7520/Oruvoa/blob/main/README.zh-CN.md)　*AI 写作*  
+书往哪里写，由你定。换一次会话，AI 仍能接着写，手边有原始资料、备选稿，还有读者写在原句旁的意见。
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/collab-hub-dark.svg"><img src="assets/collab-hub-light.svg" alt="" width="19"></picture> [**CollabHub**](https://github.com/mortal7520/collab-hub)　*软件协作*  
-让不同的 AI 编程助手各自承担一部分开发工作，再由另一模型独立审查。
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/collab-hub-dark.svg"><img src="assets/collab-hub-light.svg" alt="" width="19"></picture> [**CollabHub**](https://github.com/mortal7520/collab-hub/blob/main/README.zh-CN.md)　*AI 协作*  
+把一个目标交给一支 AI 团队。成员可以质疑最初的假设，分头尝试，再从上一次留下的进展继续做下去。
 
 ---
 
